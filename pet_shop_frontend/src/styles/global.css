@@ -1,0 +1,185 @@
+
+:root {
+    --primary-orange: #ff8c42;
+    --primary-orange-dark: #e67935;
+    --secondary-blue: #4a9eff;
+    --text-dark: #2c2c2c;
+    --text-muted: #6c757d;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: "Montserrat Alternates",'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+}
+
+.navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-orange);
+    border-color: var(--primary-orange);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-orange-dark);
+    border-color: var(--primary-orange-dark);
+}
+
+.btn-outline-primary {
+    color: var(--primary-orange);
+    border-color: var(--primary-orange);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-orange);
+    border-color: var(--primary-orange);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-orange) 0%, var(--primary-orange-dark) 100%);
+    color: white;
+    padding: 80px 0;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.rating {
+    color: #ffd700;
+}
+
+.price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--primary-orange);
+}
+
+.sidebar {
+    background: var(--bg-light);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.footer {
+    background: var(--text-dark);
+    color: white;
+    padding: 40px 0 20px;
+}
+
+.page-content {
+    min-height: calc(100vh - 200px);
+    padding: 20px 0;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--primary-orange);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.cart-badge {
+    background: var(--primary-orange);
+    color: white;
+    border-radius: 100%;
+    padding: 2px 2px;
+    font-size: 0.7rem;
+    position: absolute;
+    top: -5px;
+    right: -12px;
+}
+
+/* .page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+} */
+
+.table-responsive {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 0.2rem rgba(255, 140, 66, 0.25);
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--primary-orange);
+}
+
+.address-link {
+    transition: color 0.3s ease;
+}
+
+.address-link:hover {
+    color: var(--text-muted) !important;
+}
+
+.email-link {
+    transition: color 0.3s ease;
+}
+
+.email-link:hover {
+    color: var(--text-muted) !important;
+}
+
+.service-link {
+    transition: color 0.3s ease;
+}
+
+.service-link:hover {
+    color: var(--text-muted) !important;
+}
+
+/* Adoption modal — keep layout unchanged; only style the small "Chọn" button */
+.modal .btn-sm.btn-warning {
+    background: #ffc857;
+    border-color: #ffc857;
+    color: #222;
+    padding: 6px 10px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(255,200,87,0.12);
+}
+.choose-address-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
